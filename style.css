@@ -1,0 +1,154 @@
+body{
+    background-color: beige;
+    color: #a8a5a1;
+    margin: 5px;;
+    padding: 4px;;
+    line-height: 1.6;
+    font-size:medium;
+    margin-top: 30px;
+}
+
+h1{
+    color:#d9a441 ;
+}
+blockquote{
+    background-color:rgb(95, 95, 108);
+    border-left: 10px solid firebrick;
+    border-radius: 10px;
+    padding-left: 7.5px;
+border-bottom: none;
+
+    
+}
+h2{
+    text-align: center;
+    color:#d9a441;
+    margin-top: 40px;
+}
+header{
+    text-align: center;
+}
+nav a:hover{
+  background-color:#d9a441;
+  color: #edeae5;
+  border-radius: 15px;
+}
+nav a{
+    color: #d9a441;
+    text-decoration: none;
+    margin: 0px 5px;
+}
+p{
+    border-bottom: #d9a441 solid;
+    padding-bottom: 16.9px;
+    margin-left: 100px;
+    margin-right: 150px;
+    flex-wrap: wrap;
+    
+}
+nav{
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 33px;
+}
+section{
+   background: rgba(255, 255, 255,0.03 );
+   backdrop-filter: blur;
+   border: 1px solid rgba(217, 164, 65, 0.2);
+   border-radius: 12px;
+   padding: 25px 30px;
+   max-width: 900px;
+   margin: 25px auto;
+   box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.3);
+   
+    
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+
+}
+td,th{
+    padding: 10px 15px;
+    text-align: left;
+    border-bottom: 1px solid #333;
+}
+th{
+    background-color: rgba(217, 164, 65, 0.15);
+}
+tbody,tr {
+    background-color: gray
+}
+tbody,tr :hover{
+    background-color: lightgray;
+}
+figure{
+    text-align: center;
+    margin: 20px 0px;
+}
+img{
+    border-radius: 10px;
+    max-width: 100%;
+    border: 1px solid #d9a441;
+}
+dt{
+    color: #d9a441;
+    font-weight: bold;
+    margin-top: 12px;
+}
+dd{
+    color: #cbb994;
+    margin-left: 0px;
+
+}
+fieldset{
+    border: 1px solid #d9a441;
+    border-radius: 10px;
+    padding: 20px;
+}
+legend{
+color: #d9a441;
+font-weight: bold;
+padding: 0px 10px;
+}
+input[type="text"]
+input[type="email"]
+select,
+textarea{
+    background-color:#1a1a1a;
+    color: #e8e0d5;
+    border: 1px solid #444;
+    border-radius: 6px;
+    padding: 8px 10px;
+    font-family: inherit;
+    width: 100%;
+    max-width: 350px;
+    box-sizing: border-box;
+}
+
+input[type="text"]:focus
+input[type="email"]:focus
+select:focus
+textarea:focus{
+outline: none;
+border-color: #d9a441;
+
+}
+input[type="radio"]
+input[type="checkbox"]{
+    accent-color: #d9a441;
+}
+button[type="submit"]{
+    background-color: #d9a441;
+    color: #987e7e;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 24px;
+    font-size: 1px;
+    cursor: pointer;
+    transition: background-colour 0.2s ease;
+}
+
+
